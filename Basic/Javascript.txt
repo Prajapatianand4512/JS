@@ -1,0 +1,11 @@
+// Datatype => 
+1. Primitive  :   call by value 
+7 types  =>       1. String  2. Number  3. Boolean  4. Null  5. Undefined  6. BigInt   7. Symbol
+
+2. Non Primitive Datatype (Reference) : 
+3 types =>        1. Object    2. Array  3. Function
+
+* Note : Javascript is a Dynamically Typed Language. 
+
+Note : Bigint datatype banane  ke liye number datatype me (n) se multiply kar dete hai.
+ex. let value = 142552363337784224566665544444444444n (BigInt datatype)
