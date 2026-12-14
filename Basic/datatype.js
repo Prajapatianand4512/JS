@@ -44,10 +44,90 @@
 // console.log(typeof value)
 // console.log(value)
 
-
 // let score = 30
 // console.log(score)
 // score = 80
 // console.log(score)
+
+
+// Non-Primitive Datatype:
+
+// Object: 
+const heroes =["Shaktimaan","Chhota Bheem","Nagraaj"]
+// console.log(heroes)
+
+let student  ={
+    name: "Anand",
+    age:19,
+    branch:"IT",
+    college: "Gpl"
+
+}
+// console.log(student)
+
+
+// Function: 
+const myFunction = function(){
+    console.log("Hello World");
+
+}
+// console.log( typeof myFunction)
+// console.log(myFunction)
+
+
+// let bigNumber  = 14252363789522n
+// console.log(typeof bigNumber)
+
+
+
+//*****************************Memory******************************************
+
+// Stack (Primitive)  =>    original value ki copy milti hai.(change karne par original value me change nahi hota hai.)
+// Heap (Non-Primitive)  => original value ka reference milta hai. (jo bhi change karte hai vo original value me change hota hai.)
+
+// Stack Example:
+
+let name1 = "Anand Prajapati"
+let name2 = name1
+name2 = "Ankit Pandey"
+
+// console.log(name1)
+// console.log(name2)
+
+
+// Heap Example:
+
+let user1 = {
+    name: "Aman",
+    email: "aman34@google.com",
+    city: "Prayagraj"
+}
+
+// console.log(user1)
+
+let user2 = user1
+
+user2.email = "ankit34@gmail.com"
+user2.name = "Ankit"
+
+console.log(user1.email)
+console.log(user2.email)
+console.log(user1.name)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
