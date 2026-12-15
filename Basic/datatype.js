@@ -79,6 +79,21 @@ const myFunction = function(){
 // console.log(typeof bigNumber)
 
 
+// Creating an object
+let person = {
+    name: "Rahul",        // property
+    age: 25,              // property
+    greet: function() {   // method
+        return "Hello " + this.name;
+    }
+};
+
+// Accessing values
+console.log(person.name);      // Rahul (dot notation)
+console.log(person["age"]);    // 25 (bracket notation)
+console.log(person.greet());   // Hello Rahul
+
+
 
 //*****************************Memory******************************************
 
